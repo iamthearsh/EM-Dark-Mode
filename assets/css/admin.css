@@ -1,0 +1,83 @@
+/* EM Dark Mode - Admin Styles */
+
+.em-dark-mode-settings {
+    max-width: 800px;
+}
+
+.em-dark-mode-settings h1 {
+    color: #1d2327;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #667eea;
+}
+
+.em-dark-mode-settings .form-table th {
+    font-weight: 500;
+    color: #374151;
+    padding: 20px 10px 20px 0;
+}
+
+.em-dark-mode-settings .form-table td {
+    padding: 15px 10px;
+}
+
+.em-dark-mode-settings select {
+    min-width: 200px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+.em-dark-mode-settings input[type="number"] {
+    width: 80px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+.em-dark-mode-settings input[type="color"] {
+    width: 60px;
+    height: 40px;
+    padding: 2px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    cursor: pointer;
+}
+
+.em-dark-mode-settings input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.em-dark-mode-settings .description {
+    color: #6b7280;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+.em-dark-mode-settings .submit .button-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    padding: 10px 25px;
+    font-size: 14px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.em-dark-mode-settings .submit .button-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+
+    .em-dark-mode-settings .form-table th,
+    .em-dark-mode-settings .form-table td {
+        display: block;
+        padding: 10px 0;
+    }
+}

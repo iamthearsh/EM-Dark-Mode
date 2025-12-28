@@ -1,0 +1,225 @@
+/* EM Dark Mode - Frontend Styles */
+
+/* CSS Variables for theming */
+:root {
+    --em-dark-bg: #1a1a2e;
+    --em-dark-text: #eaeaea;
+    --em-transition: 0.3s;
+}
+
+/* Dark mode styles applied to body */
+body.em-dark-mode {
+    background-color: var(--em-dark-bg) !important;
+    color: var(--em-dark-text) !important;
+    transition: background-color var(--em-transition) ease, color var(--em-transition) ease;
+}
+
+/* Invert common elements in dark mode */
+body.em-dark-mode img:not(.em-no-invert),
+body.em-dark-mode video:not(.em-no-invert) {
+    opacity: 0.9;
+}
+
+body.em-dark-mode a {
+    color: #7dd3fc;
+}
+
+body.em-dark-mode a:hover {
+    color: #38bdf8;
+}
+
+/* Dark mode for common elements */
+body.em-dark-mode header,
+body.em-dark-mode nav,
+body.em-dark-mode footer,
+body.em-dark-mode aside,
+body.em-dark-mode .sidebar,
+body.em-dark-mode .widget {
+    background-color: #16213e !important;
+    color: var(--em-dark-text) !important;
+}
+
+body.em-dark-mode article,
+body.em-dark-mode .entry-content,
+body.em-dark-mode .post,
+body.em-dark-mode .page,
+body.em-dark-mode .card,
+body.em-dark-mode .box {
+    background-color: #1f2937 !important;
+    color: var(--em-dark-text) !important;
+}
+
+body.em-dark-mode input,
+body.em-dark-mode textarea,
+body.em-dark-mode select {
+    background-color: #374151 !important;
+    color: var(--em-dark-text) !important;
+    border-color: #4b5563 !important;
+}
+
+body.em-dark-mode button:not(.em-dark-mode-toggle),
+body.em-dark-mode .button,
+body.em-dark-mode .btn {
+    background-color: #3b82f6 !important;
+    color: #ffffff !important;
+}
+
+body.em-dark-mode table {
+    background-color: #1f2937 !important;
+}
+
+body.em-dark-mode th,
+body.em-dark-mode td {
+    border-color: #4b5563 !important;
+    color: var(--em-dark-text) !important;
+}
+
+body.em-dark-mode blockquote {
+    background-color: #1f2937 !important;
+    border-left-color: #3b82f6 !important;
+    color: #d1d5db !important;
+}
+
+body.em-dark-mode code,
+body.em-dark-mode pre {
+    background-color: #111827 !important;
+    color: #10b981 !important;
+}
+
+body.em-dark-mode hr {
+    border-color: #4b5563 !important;
+}
+
+/* Toggle Button Styles */
+.em-dark-mode-toggle {
+    position: fixed;
+    z-index: 999999;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.em-dark-mode-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.em-dark-mode-toggle:active {
+    transform: scale(0.95);
+}
+
+/* Position classes */
+.em-dark-mode-toggle.bottom-right {
+    bottom: 20px;
+    right: 20px;
+}
+
+.em-dark-mode-toggle.bottom-left {
+    bottom: 20px;
+    left: 20px;
+}
+
+.em-dark-mode-toggle.top-right {
+    top: 20px;
+    right: 20px;
+}
+
+.em-dark-mode-toggle.top-left {
+    top: 20px;
+    left: 20px;
+}
+
+/* Icon styles */
+.em-dark-mode-toggle .em-icon-sun,
+.em-dark-mode-toggle .em-icon-moon {
+    font-size: 24px;
+    position: absolute;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.em-dark-mode-toggle .em-icon-sun {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+}
+
+.em-dark-mode-toggle .em-icon-moon {
+    opacity: 0;
+    transform: rotate(-180deg) scale(0);
+}
+
+/* Dark mode active state */
+body.em-dark-mode .em-dark-mode-toggle {
+    background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+    box-shadow: 0 4px 15px rgba(30, 58, 95, 0.4);
+}
+
+body.em-dark-mode .em-dark-mode-toggle .em-icon-sun {
+    opacity: 0;
+    transform: rotate(180deg) scale(0);
+}
+
+body.em-dark-mode .em-dark-mode-toggle .em-icon-moon {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+}
+
+/* Smooth transition for all elements */
+body,
+body * {
+    transition: background-color var(--em-transition) ease, 
+                color var(--em-transition) ease,
+                border-color var(--em-transition) ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .em-dark-mode-toggle {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .em-dark-mode-toggle .em-icon-sun,
+    .em-dark-mode-toggle .em-icon-moon {
+        font-size: 20px;
+    }
+    
+    .em-dark-mode-toggle.bottom-right,
+    .em-dark-mode-toggle.bottom-left {
+        bottom: 15px;
+    }
+    
+    .em-dark-mode-toggle.bottom-right,
+    .em-dark-mode-toggle.top-right {
+        right: 15px;
+    }
+    
+    .em-dark-mode-toggle.bottom-left,
+    .em-dark-mode-toggle.top-left {
+        left: 15px;
+    }
+}
+
+/* Animation for first load */
+@keyframes em-fade-in {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.em-dark-mode-toggle {
+    animation: em-fade-in 0.5s ease forwards;
+}
